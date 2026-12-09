@@ -8,21 +8,21 @@ Cột "% việc có người duyệt" ghi số phần trăm, ví dụ `25%`. M�
 
 | Mức | AI làm gì | Người làm gì | Cổng để lên mức này | Điều kiện cần: dữ liệu, hạ tầng, tuân thủ, con người | % việc có người duyệt | Ai duyệt |
 |---|---|---|---|---|---|---|
-| Mức 0 · Gợi ý | <!-- Điền --> | <!-- Điền --> | Không cần: điểm xuất phát | <!-- Điền --> | 100% | <!-- Điền --> |
-| Mức 1 · Hỗ trợ có duyệt | <!-- Điền --> | <!-- Điền --> | <!-- Điền: chỉ số + ngưỡng + cỡ mẫu + người xác nhận. Ví dụ: 0 lỗi nghiêm trọng trên 1.000 ca (lỗi thật < 0,3%), trưởng nhóm sản phẩm xác nhận --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 2 · Tự động một phần | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 3 · Tự động có giám sát | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mức 0 · Gợi ý | Soạn sẵn bản tóm tắt và danh sách thẻ đề xuất từ ghi chú thô | Đọc, sửa, chấp nhận hoặc từ chối mọi bản tóm tắt trước khi lưu | Không cần: điểm xuất phát | Bộ đề tối thiểu 50 ca để quan sát; thông báo người dùng đang dùng AI; nhật ký cơ bản | 100% | Người dùng cuối (chủ ghi chú) |
+| Mức 1 · Hỗ trợ có duyệt | Tự tạo tóm tắt + gắn thẻ cho ghi chú họp đơn giản (≤ 30 phút, 1 chủ đề chính) | Duyệt mẫu 25% và mọi ca AI đánh dấu không chắc; sửa khi cần | Tỷ lệ người phải sửa < 20% trên ≥ 300 ca; lỗi nghiêm trọng (sai ý chính) = 0; trưởng nhóm sản phẩm xác nhận | Bộ đề ≥ 300 ca; quyền dùng dữ liệu ghi chú thử nghiệm; form đồng ý cơ bản; hàng chờ duyệt | 25% | Người dùng cuối + trưởng nhóm sản phẩm (mẫu) |
+| Mức 2 · Tự động một phần | Tự tóm tắt + gắn thẻ hầu hết ghi chú họp và chat; tự chuyển người khi độ tin cậy thấp | Xử lý ca chuyển lên; kiểm tra ngẫu nhiên 10% | Tỷ lệ đúng ≥ 90% trên ≥ 500 ca bộ đề; thời gian tìm lại trung bình ≤ 40 giây trên ≥ 100 truy vấn; trưởng nhóm sản phẩm + người phụ trách tuân thủ xác nhận | Bộ đề ≥ 500 ca; phân loại rủi ro hoàn tất; nhật ký đầy đủ + bảng giám sát; quyền dừng hệ thống | 10% | Người phụ trách ca chuyển lên |
+| Mức 3 · Tự động có giám sát | Tự tóm tắt, gắn thẻ, gợi ý action item và lưu vào kho tìm kiếm cho hầu hết nguồn | Theo dõi bảng số liệu hàng tuần; xử lý ngoại lệ và khiếu nại | Tỷ lệ đúng ≥ 95% trên ≥ 1.000 ca; 0 lỗi nghiêm trọng trên 1.000 ca (lỗi thật < 0,3%); so sánh nhóm có/không dùng; lãnh đạo sản phẩm xác nhận | Dữ liệu tự cập nhật; kế hoạch giữ kỹ năng người duyệt; biện pháp kiểm soát theo Luật AI; đường lùi về Mức 2 | 5% | Lãnh đạo sản phẩm (giám sát) |
 
 ## B · Số đầu vào để tính chi phí mỗi việc
 
 Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn vị). Viết `80.000`, `80k` hoặc `80 nghìn`; đừng viết `80` khi ý là 80 nghìn. "Việc" là một đơn vị công việc AI xử lý, ví dụ một hội thoại, một hồ sơ.
 
-- Chi phí mô hình mỗi việc: <!-- Điền: số -->
-- Chi phí hạ tầng, công cụ khác mỗi việc: <!-- Điền: số -->
-- Số phút mỗi lần duyệt: <!-- Điền: số -->
-- Chi phí một giờ của người duyệt: <!-- Điền: số -->
-- Doanh thu hoặc giá trị mỗi việc: <!-- Điền: số. Không có doanh thu: phút tiết kiệm ÷ 60 × chi phí giờ, ghi là ước lượng ở dòng Nguồn -->
-- Nguồn các số trên: <!-- Điền: file CS9 của nhóm (dòng nào) hoặc "ước lượng của nhóm: …" -->
+- Chi phí mô hình mỗi việc: 120
+- Chi phí hạ tầng, công cụ khác mỗi việc: 80
+- Số phút mỗi lần duyệt: 1,5
+- Chi phí một giờ của người duyệt: 80.000
+- Doanh thu hoặc giá trị mỗi việc: 2.500
+- Nguồn các số trên: ước lượng của nhóm: mô hình ≈ 120 đ/lượt tóm tắt ngắn; hạ tầng (lưu trữ + embedding) ≈ 80 đ; duyệt 1,5 phút × 80.000 đ/giờ; giá trị = ước lượng 3–4 phút tiết kiệm × 80.000 đ/giờ ≈ 2.500 đ
 
 ## C · Chi phí mỗi việc và biên lợi nhuận theo mức
 
@@ -30,9 +30,9 @@ Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn v�
 
 | Mức | % duyệt | Chi phí mỗi việc | Biên lợi nhuận |
 |---|---|---|---|
-| Mức 0 | | | |
-| Mức 1 | | | |
-| Mức 2 | | | |
-| Mức 3 | | | |
+| Mức 0 | 100% | 2.200 | 12% |
+| Mức 1 | 25% | 700 | 72% |
+| Mức 2 | 10% | 400 | 84% |
+| Mức 3 | 5% | 300 | 88% |
 
-- Kết luận từ bảng C: <!-- Điền: biên đạt mức nhóm cần từ mức nào; vậy mức nào phải ngắn, mức nào là đích -->
+- Kết luận từ bảng C: Biên ≥ 60% chỉ đạt từ Mức 1 trở đi (72%). Mức 0 chỉ 12% nên phải ngắn và nhỏ (chỉ để thu thập dữ liệu và thói quen người dùng). Đích chính là Mức 2 (biên 84%) khi đã qua cổng chất lượng; Mức 3 là mục tiêu dài hạn khi giám sát ổn định.

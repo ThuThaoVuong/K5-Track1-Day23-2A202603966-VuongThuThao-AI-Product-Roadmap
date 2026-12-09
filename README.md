@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vương Thu Thảo
+- Mã học viên: 2A202603966
+- Lớp: Track 1
+- Sản phẩm AI: NoteGather – AI thu thập, tóm tắt, gắn thẻ và tìm kiếm ghi chú từ cuộc họp, chat, tài liệu, giúp giảm thời gian tìm lại thông tin và không bỏ sót việc quan trọng.
 
 | Nhiệm vụ | File |
 |---|---|
